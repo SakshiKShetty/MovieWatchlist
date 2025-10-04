@@ -1,0 +1,102 @@
+html, body {
+      font-family: "Inter", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+}
+#container{
+    color: white;
+       height: 200px;   /* add this */
+    width: 100%;  
+    background-image: url(imgg.png);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+h1,h2{
+    margin: 20px;
+}
+h1{
+    font-size: 40px;
+    font-weight: 900px;
+}
+h2{
+    font-size: 14px;
+}
+.reel {
+ margin-top: 100px;
+  flex: 1; 
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+}
+
+.reel i {
+    
+  font-size: 80px;
+  color: #2E2E2F;
+}
+.search {
+   
+  display: flex;
+  justify-content: center;   
+  align-items: center;
+  margin: -20px auto;
+  width: 80%;               
+  max-width: 500px;          
+}
+
+.mname {
+  flex: 1;                  
+  height: 40px;
+  padding: 0 40px;            
+  background-color: #2E2E2F;
+  border: none;
+  border-radius: 6px 0 0 6px; 
+  color: white;
+  font-size: 14px;
+  background-image: url('https://img.icons8.com/ios-glyphs/30/9ca3af/search--v1.png');
+  background-repeat: no-repeat;
+  background-position: 10px center; 
+  background-size: 16px;          
+}
+
+button {
+  height: 40px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 0 6px 6px 0;  
+  background-color: #4B4B4B;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #5c5c5c;
+}
+p{ text-align: center;
+    color: #2E2E2F;
+    font-weight: 700;
+    margin-top: 0px;
+}
+#display{
+  margin: 50px;
+  /* border:2px solid white */
+}
+#poster{
+  margin-right: 10px;
+  width:100px;
+  height: 150px;
+  float: left;
+}
+#tit,#watch{
+  display: flex;
+  justify-content: space-around;
+  font-size: 14px;
+  color: white;
+}
+h3{
+  color: #787878;
+}
